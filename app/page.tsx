@@ -63,17 +63,17 @@ export default function Portfolio() {
       date: "06/2026 – Present",
       location: "Addis Ababa, Ethiopia",
       description: [
-        "Build fintech microservices for Dashen Bank’s Super App, serving 2M+ subscribers and processing 25M+ transactions worth 250B+ Birr (as of March 2026), along with branch portal systems and Dashen Wallet branch-side configuration.",
+        // "Build fintech microservices for Dashen Bank’s Super App, serving 2M+ subscribers and processing 25M+ transactions worth 250B+ Birr (as of March 2026), along with branch portal systems and Dashen Wallet branch-side configuration.",
         "Implement idempotency to prevent duplicate payments, double-entry accounting, transaction reconciliation, and automated settlements, with secure secret management for credentials.",
-        "Design scalable background workers and event pipelines using Kafka and Redis for low-latency transaction processing.",
+        // "Design scalable background workers and event pipelines using Kafka and Redis for low-latency transaction processing.",
       ],
       stack: [
-        "Node.js (Express.js, NestJS)",
-        "TypeScript",
-        "Redis",
-        "Kafka",
-        "PostgreSQL",
-        "MongoDB",
+        // "Node.js (Express.js, NestJS)",
+        // "TypeScript",
+        // "Redis",
+        // "Kafka",
+        // "PostgreSQL",
+        // "MongoDB",
       ],
     },
     {
@@ -139,26 +139,26 @@ export default function Portfolio() {
   ];
 
   const projects = [
-    {
-      title: "Dashen Bank Super App — Scheduled Payments",
-      subtitle: "Enterprise Fintech Microservices",
-      category: "Fintech & Backend",
-      featured: true,
-      description:
-        "Built backend services for scheduled and recurring payments across Telebirr and M-Pesa wallets on Dashen Bank's Super App serving 2M+ subscribers. Implemented idempotency to prevent duplicate payments, transaction reconciliation, double-entry accounting, and secure secret management with SMS/email notifications.",
-      tech: [
-        "Node.js",
-        "NestJS",
-        "Express.js",
-        "TypeScript",
-        "Kafka",
-        "Redis",
-        "PostgreSQL",
-        "MongoDB",
-      ],
-      internalUse: true,
-      badge: "Flagship Fintech",
-    },
+    // {
+    //   title: "Dashen Bank Super App — Scheduled Payments",
+    //   subtitle: "Enterprise Fintech Microservices",
+    //   category: "Fintech & Backend",
+    //   featured: true,
+    //   description:
+    //     "Built backend services for scheduled and recurring payments across Telebirr and M-Pesa wallets on Dashen Bank's Super App serving 2M+ subscribers. Implemented idempotency to prevent duplicate payments, transaction reconciliation, double-entry accounting, and secure secret management with SMS/email notifications.",
+    //   tech: [
+    //     "Node.js",
+    //     "NestJS",
+    //     "Express.js",
+    //     "TypeScript",
+    //     "Kafka",
+    //     "Redis",
+    //     "PostgreSQL",
+    //     "MongoDB",
+    //   ],
+    //   internalUse: true,
+    //   badge: "Flagship Fintech",
+    // },
     {
       title: "AssistFlow AI — Autonomous Executive Assistant",
       subtitle: "AI Scheduling & Workflow Orchestration",
@@ -707,12 +707,12 @@ export default function Portfolio() {
                 <span className="font-semibold text-neutral-700 dark:text-neutral-300">fintech and agritech</span>{" "}microservices, RESTful APIs, and AI-powered
                 workflow automations using tools like n8n.
               </p>
-              <p>
+              {/* <p>
                 Currently developing payment services for Dashen Bank’s Super
                 App (serving 2M+ subscribers, with 25M+ transactions worth 250B+
                 Birr), focusing on reliable payment processing, idempotency,
                 double-entry accounting, and transaction reconciliation.
-              </p>
+              </p> */}
               <p>
                 Experienced in backend development with Node.js (NestJS,
                 Express.js, and Fastify), Python (FastAPI), and Go (Chi);
