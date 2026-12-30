@@ -64,7 +64,7 @@ export default function Portfolio() {
       location: "Addis Ababa, Ethiopia",
       description: [
         // "Build fintech microservices for Dashen Bank’s Super App, serving 2M+ subscribers and processing 25M+ transactions worth 250B+ Birr (as of March 2026), along with branch portal systems and Dashen Wallet branch-side configuration.",
-        "Implement idempotency to prevent duplicate payments, double-entry accounting, transaction reconciliation, and automated settlements, with secure secret management for credentials.",
+        // "Implement idempotency to prevent duplicate payments, double-entry accounting, transaction reconciliation, and automated settlements, with secure secret management for credentials.",
         // "Design scalable background workers and event pipelines using Kafka and Redis for low-latency transaction processing.",
       ],
       stack: [
